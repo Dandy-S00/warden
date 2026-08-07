@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Warden
+Comment=Web security auditing proxy
+Exec=warden
+Icon=io.github.you.Warden
+Terminal=false
+Categories=Development;Security;Network;
+StartupNotify=true

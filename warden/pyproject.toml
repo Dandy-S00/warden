@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "warden"
+version = "0.1.0"
+description = "A native GTK web security auditing proxy for Fedora Linux"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "mitmproxy>=10.0",
+    "PyGObject>=3.46",
+]
+
+[project.scripts]
+warden = "warden.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["warden*"]
